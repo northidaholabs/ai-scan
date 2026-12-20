@@ -1,15 +1,22 @@
 :root{
-  --night:#121a16;
-  --paper:#e7efe8;
-  --ink:#152019;
-  --soft:#3a4d42;
-  --mist:#c5d4cb;
+  --night:#0b110e;
+  --paper:#0b110e;
+  --ink:#e7efe8;
+  --soft:#b6c8bd;
+  --mist:rgba(231,239,232,.14);
   --copper:#d4894a;
   --ember:#c45c32;
-  --ember-ink:#a84826;
+  --ember-ink:#e5a164;
 }
 *{box-sizing:border-box}
-html,body{background:var(--paper);color:var(--ink)}
+html,body{
+  min-height:100%;
+  background:
+    radial-gradient(ellipse 68% 36% at 15% 4%, rgba(212,137,74,.08), transparent 62%),
+    radial-gradient(ellipse 60% 34% at 88% 20%, rgba(47,107,69,.10), transparent 64%),
+    var(--night);
+  color:var(--ink);
+}
 body{
   margin:0;
   font-family:"Manrope",sans-serif;
@@ -109,7 +116,7 @@ ul.cases li.ready .go{
 }
 figure{margin:18px 0 24px}
 figure picture{display:block}
-figure img{width:100%;height:auto;display:block;background:var(--night)}
+figure img{width:100%;height:auto;display:block;background:#070c0f;border:1px solid rgba(231,239,232,.12);border-radius:8px}
 figcaption{color:var(--soft);margin-top:8px;max-width:68ch}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:20px 24px;margin:8px 0 24px}
@@ -120,6 +127,7 @@ figcaption{color:var(--soft);margin-top:8px;max-width:68ch}
   font-size:32px;
   line-height:1.1;
   letter-spacing:-.02em;
+  color:var(--copper);
 }
 .facts span{display:block;color:var(--soft);margin-top:4px}
 .box{margin:20px 0;max-width:68ch}
@@ -139,7 +147,7 @@ main{min-width:0;width:min(960px,100%);overflow-x:clip}
 .lead p{max-width:42ch;margin:0}
 .lead .metric{margin-top:10px;font-weight:600}
 .lead > article > a{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600}
-.lead img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--night)}
+.lead img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#070c0f;border:1px solid rgba(231,239,232,.12);border-radius:8px}
 .lead img.section,.lead img.plan{aspect-ratio:auto;object-fit:contain;height:auto}
 .lead figure{margin:0 0 16px}
 .group h2{font-size:26px;color:var(--soft);margin-top:32px}
